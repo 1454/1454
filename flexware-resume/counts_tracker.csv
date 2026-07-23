@@ -1,0 +1,13 @@
+protocol_id,title,phase,cluster,confirmed,count_metric,your_count,notes
+003,HMI object configuration testing,IQ/config,HMI/SCADA,yes,objects_or_tags,,
+007,OSI PI connection testing,IQ/interface,Historian/PI,yes,pi_points_or_connections,,
+501,Timesync,OQ,Security/Data integrity,yes,servers_or_nodes_synced,,
+502,User group testing,OQ,Security/Part 11,yes,roles_or_groups,,
+503,HMI design verification,OQ,HMI/SCADA,yes,screens_or_displays,,
+504,Alarm testing,OQ,HMI/Alarms,yes,alarms_exercised,,
+505,Parameter testing (UPP/recipe),OQ,Recipe/UPP,yes,parameters_or_setpoints,,
+507,Loop check verification testing,IQ/OQ,Field I/O,probable,loops_checked,,"Confirm ID in master index"
+510,GIRP connection verification,OQ,Interfaces,yes,interface_test_cases,,
+511,Unknown,OQ,TBD,no,tbd,,"Identify from TOC; candidates: e-sign, failover, batch report, interlocks, OPC"
+513,Data collection testing,OQ,Historian/PI,yes,tags_or_collection_points,,
+515,Action audit trail verification testing,OQ,Security/Part 11,yes,audited_actions_proven,,
