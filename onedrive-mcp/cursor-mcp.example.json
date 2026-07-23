@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "onedrive": {
+      "command": "node",
+      "args": ["/ABS/PATH/TO/workspace/onedrive-mcp/dist/index.js"],
+      "env": {
+        "ONEDRIVE_CLIENT_ID": "YOUR-ENTRA-APP-CLIENT-ID",
+        "ONEDRIVE_TENANT": "common"
+      }
+    }
+  }
+}
