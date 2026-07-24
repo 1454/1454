@@ -1,8 +1,8 @@
 # Resume quantification cheat sheet
 
-## Confirmed protocol coverage: 11 IDs
+## Confirmed protocol coverage: 12 IDs
 
-003, 007, 501, 502, 503, 504, 505, 510, 513, 515, plus probable 507 (loop check). 511 still unknown.
+003, 007, 501, 502, 503, 504, 505, 510, 511, 513, 515, plus probable 507 (loop check).
 
 ## Coverage scorecard (self-rate after counting)
 
@@ -11,8 +11,8 @@
 | HMI/SCADA | 003, 503, 504 | High |
 | Security / Part 11 | 502, 515, 501 | High |
 | Historian / PI | 007, 513 | High |
-| Recipe / UPP | 505 | Medium-High (strong if param count is large) |
-| Interfaces | 510, 511? | Medium until 511 identified |
+| Recipe / UPP / batch interlock | 505, 511 | High (params + recipe connection + batch end interlocks) |
+| Interfaces | 510, 511 | High |
 | Field I/O | 507? | High if loop count is large |
 
 ## Fast quantification workflow (from your binders)

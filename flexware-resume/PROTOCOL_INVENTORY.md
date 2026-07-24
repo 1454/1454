@@ -15,21 +15,9 @@ Source list from executed Flexware work (B+L site support). Protocol IDs are tre
 | 505 | Parameter testing (UPP / recipe) | OQ / batch recipe | Recipe/UPP parameters, setpoint limits, batch control | Confirmed |
 | 507? | Loop check verification testing | IQ/OQ / I/O | I/O loop checks, field device to HMI/PLC verify | Probable ID. Confirm in protocol index |
 | 510 | GIRP connection verification | OQ / interface | External system interface (GIRP), connection/handshake | Confirmed |
-| 511 | Unknown | OQ / ? | Fill from master protocol index / TOC | Gap |
+| 511 | Recipe connection and batch end interlock | OQ / batch / interlock | Recipe interface, batch end interlocks / permissives | Confirmed |
 | 513 | Data collection testing | OQ / historian | Process data historization, buffering, collection continuity | Confirmed |
 | 515 | Action audit trail verification | OQ / compliance | Audit trail, operator action logging, Part 11 / Annex 11 | Confirmed |
-
-### Strong candidates for 511 (check the package TOC)
-
-Common neighbors between 510 (interface) and 513 (data collection):
-
-1. Electronic signature / e-sign verification
-2. Redundancy / failover / store-and-forward
-3. Batch report / electronic batch record interface
-4. Interlock / permissive verification
-5. Network / OPC connectivity verification
-6. Security / login / password policy testing
-7. Alarm shelving / inhibit / disable controls
 
 ### Confirm 507
 
@@ -53,7 +41,8 @@ Pull these from signed protocols, attachments, and deviation logs. Blank cells a
 | I/O loops checked (507?) | Loop check sheets | |
 | User roles / groups verified (502) | Security matrix | |
 | Audit trail actions proven (515) | Action/result tables | |
-| External interfaces verified (007, 510, maybe 511) | Interface test cases | |
+| External interfaces verified (007, 510, 511 recipe connection) | Interface test cases | |
+| Batch end interlocks verified (511) | Interlock / permissive matrices | |
 | Deviations opened / closed | Deviation / exception log | |
 | Punchlist / defects found and cleared | Punchlist | |
 | Systems / areas covered (lines, skids, units) | Scope section of protocols | |
@@ -74,11 +63,11 @@ Protocols: 003, 503, 504, (507 loop check if confirmed).
 
 Resume angle: verified HMI object configuration, design against approved graphics/spec, and alarm behavior end-to-end.
 
-### 3. Recipe / parameter (UPP) testing
+### 3. Recipe / parameter (UPP) and batch interlock testing
 
-Protocol: 505.
+Protocols: 505, 511.
 
-Resume angle: exercised Unit Procedure Parameters / recipe setpoints and limits under controlled test cases.
+Resume angle: exercised Unit Procedure Parameters / recipe setpoints and limits, verified recipe connection, and confirmed batch end interlock / permissive behavior.
 
 ### 4. Historian and data path (OSI PI)
 
@@ -88,9 +77,9 @@ Resume angle: verified OSI PI connectivity and process data collection path from
 
 ### 5. System integration / interfaces
 
-Protocols: 510 GIRP, 007 PI, possibly 511.
+Protocols: 510 GIRP, 007 PI, 511 recipe connection.
 
-Resume angle: verified cross-system connections required for production data and/or recipe/execution flow.
+Resume angle: verified cross-system connections required for production data and recipe/execution flow, including batch end interlocks.
 
 ---
 
@@ -102,26 +91,27 @@ Use only numbers you can defend from signed docs.
 2. Verified **[N]** HMI displays / objects against approved design and configuration matrices (protocols 003, 503).
 3. Completed alarm verification covering **[N]** alarm conditions, including annunciation, acknowledgment, and logging behavior (504).
 4. Performed UPP / recipe parameter testing for **[N]** parameters / setpoints across **[N]** unit procedures or recipes (505).
-5. Confirmed OSI PI interface and data collection for **[N]** tags / points, including time-sync integrity for historized records (007, 513, 501).
-6. Validated role-based user group access and operator-action audit trail behavior supporting 21 CFR Part 11 / data-integrity expectations (502, 515).
-7. Verified GIRP connection and **[N]** additional system interfaces required for production data exchange (510, [511 if applicable]).
-8. Supported loop-check / I/O verification across **[N]** analog and digital points from field device through PLC/HMI indication (507 if confirmed).
+5. Verified recipe connection and batch end interlock / permissive behavior across **[N]** interlock conditions (511).
+6. Confirmed OSI PI interface and data collection for **[N]** tags / points, including time-sync integrity for historized records (007, 513, 501).
+7. Validated role-based user group access and operator-action audit trail behavior supporting 21 CFR Part 11 / data-integrity expectations (502, 515).
+8. Verified GIRP and recipe connections required for production data exchange and batch execution (510, 511).
+9. Supported loop-check / I/O verification across **[N]** analog and digital points from field device through PLC/HMI indication (507 if confirmed).
 
 ### One condensed “hero” bullet
 
-Supported Flexware commissioning / OQ verification at Bausch + Lomb for a GMP automation system, covering HMI design and object configuration, alarm and recipe/UPP testing, OSI PI connectivity and data collection, GIRP interface checks, user-group security, timesync, and action audit-trail verification.
+Supported Flexware commissioning / OQ verification at Bausch + Lomb for a GMP automation system, covering HMI design and object configuration, alarm and recipe/UPP testing, recipe connection and batch end interlocks, OSI PI connectivity and data collection, GIRP interface checks, user-group security, timesync, and action audit-trail verification.
 
 ---
 
 ## Keyword bank (ATS-friendly)
 
-Flexware · HMI · SCADA · SAT · OQ · IQ · commissioning · loop check · alarm management · recipe / UPP · batch parameters · OSI PI · AVEVA PI · historian · data collection · audit trail · 21 CFR Part 11 · Annex 11 · ALCOA+ · RBAC · user groups · NTP / timesync · GIRP · interface verification · data integrity · GMP · life sciences manufacturing
+Flexware · HMI · SCADA · SAT · OQ · IQ · commissioning · loop check · alarm management · recipe / UPP · batch parameters · recipe connection · batch end interlock · interlocks / permissives · OSI PI · AVEVA PI · historian · data collection · audit trail · 21 CFR Part 11 · Annex 11 · ALCOA+ · RBAC · user groups · NTP / timesync · GIRP · interface verification · data integrity · GMP · life sciences manufacturing
 
 ---
 
 ## Gaps to close next (highest resume ROI)
 
-1. Pull the **master protocol index / TOC** and fill 511 + confirm 507.
+1. Pull the **master protocol index / TOC** and confirm 507 (loop check).
 2. Export or photograph count tables: alarms, PI tags, HMI screens, UPP params, loops.
 3. Note your role on each protocol: executor, witness, reviewer, deviation owner.
 4. Capture scope: which line, skid, area, or system names (if releasable).

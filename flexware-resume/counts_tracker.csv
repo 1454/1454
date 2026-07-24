@@ -8,6 +8,6 @@ protocol_id,title,phase,cluster,confirmed,count_metric,your_count,notes
 505,Parameter testing (UPP/recipe),OQ,Recipe/UPP,yes,parameters_or_setpoints,,
 507,Loop check verification testing,IQ/OQ,Field I/O,probable,loops_checked,,"Confirm ID in master index"
 510,GIRP connection verification,OQ,Interfaces,yes,interface_test_cases,,
-511,Unknown,OQ,TBD,no,tbd,,"Identify from TOC; candidates: e-sign, failover, batch report, interlocks, OPC"
+511,Recipe connection and batch end interlock,OQ,Recipe/Interlocks,yes,recipe_connections_or_interlocks,,
 513,Data collection testing,OQ,Historian/PI,yes,tags_or_collection_points,,
 515,Action audit trail verification testing,OQ,Security/Part 11,yes,audited_actions_proven,,
