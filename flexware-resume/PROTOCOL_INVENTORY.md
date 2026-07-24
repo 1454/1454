@@ -87,7 +87,7 @@ Resume angle: verified cross-system connections required for production data and
 
 Use only numbers you can defend from signed docs.
 
-1. Executed **[N]** Flexware automation verification protocols spanning HMI configuration, alarms, recipes/UPP, OSI PI connectivity, data collection, and audit-trail controls.
+1. Executed **[N]** automation verification protocols (Flexware / Eli Lilly) spanning HMI configuration, alarms, recipes/UPP, OSI PI connectivity, data collection, and audit-trail controls.
 2. Verified **[N]** HMI displays / objects against approved design and configuration matrices (protocols 003, 503).
 3. Completed alarm verification covering **[N]** alarm conditions, including annunciation, acknowledgment, and logging behavior (504).
 4. Performed UPP / recipe parameter testing for **[N]** parameters / setpoints across **[N]** unit procedures or recipes (505).
