@@ -1,6 +1,6 @@
 # Flexware Commissioning / Validation Inventory
 
-Source list from executed Flexware work (B+L site support). Protocol IDs are treated as SAT/OQ-style verification scripts unless your site package labels them otherwise.
+Source list from work performed at Flexware Innovation for an Eli Lilly project. Protocol IDs are treated as SAT/OQ-style verification scripts unless your site package labels them otherwise.
 
 ## Protocol map (known + inferred)
 
@@ -99,13 +99,13 @@ Use only numbers you can defend from signed docs.
 
 ### One condensed “hero” bullet
 
-Supported Flexware commissioning / OQ verification at Bausch + Lomb for a GMP automation system, covering HMI design and object configuration, alarm and recipe/UPP testing, recipe connection and batch end interlocks, OSI PI connectivity and data collection, GIRP interface checks, user-group security, timesync, and action audit-trail verification.
+Supported commissioning / OQ verification at Flexware Innovation for an Eli Lilly GMP automation system, covering HMI design and object configuration, alarm and recipe/UPP testing, recipe connection and batch end interlocks, OSI PI connectivity and data collection, GIRP interface checks, user-group security, timesync, and action audit-trail verification.
 
 ---
 
 ## Keyword bank (ATS-friendly)
 
-Flexware · HMI · SCADA · SAT · OQ · IQ · commissioning · loop check · alarm management · recipe / UPP · batch parameters · recipe connection · batch end interlock · interlocks / permissives · OSI PI · AVEVA PI · historian · data collection · audit trail · 21 CFR Part 11 · Annex 11 · ALCOA+ · RBAC · user groups · NTP / timesync · GIRP · interface verification · data integrity · GMP · life sciences manufacturing
+Flexware Innovation · Eli Lilly · HMI · SCADA · SAT · OQ · IQ · commissioning · loop check · alarm management · recipe / UPP · batch parameters · recipe connection · batch end interlock · interlocks / permissives · OSI PI · AVEVA PI · historian · data collection · audit trail · 21 CFR Part 11 · Annex 11 · ALCOA+ · RBAC · user groups · NTP / timesync · GIRP · interface verification · data integrity · GMP · life sciences manufacturing · pharmaceutical automation
 
 ---
 
@@ -115,4 +115,4 @@ Flexware · HMI · SCADA · SAT · OQ · IQ · commissioning · loop check · al
 2. Export or photograph count tables: alarms, PI tags, HMI screens, UPP params, loops.
 3. Note your role on each protocol: executor, witness, reviewer, deviation owner.
 4. Capture scope: which line, skid, area, or system names (if releasable).
-5. If OneDrive Work\B+L holds signed packages, point an agent at that folder for exact counts.
+5. If signed Flexware / Lilly protocol packages are available (OneDrive or local binders), point an agent at that folder for exact counts.
