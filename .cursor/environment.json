@@ -1,0 +1,4 @@
+{
+  "name": "onedrive-mcp",
+  "install": "if [ -f onedrive-mcp/package.json ]; then cd onedrive-mcp && npm ci && npm run build; else echo 'onedrive-mcp/ not present on this branch; skipping install'; fi"
+}
